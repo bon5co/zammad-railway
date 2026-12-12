@@ -1,4 +1,4 @@
-# Zammad 7.2.3 wrapper for Railway.
+# Zammad 7.3.1 wrapper for Railway.
 #
 # Two things this image changes about a stock Zammad deploy:
 #
@@ -19,7 +19,7 @@
 # Everything the deploy form should not ask for is baked here as ENV: a literal
 # defaultValue is dropped by templateGenerate and would publish as a blank
 # required field.
-FROM ghcr.io/zammad/zammad:7.2.3@sha256:487ea743107a4c4af6717c1c149bb5dfc4f5308d2aff5dac2bf68fa0d379a034
+FROM ghcr.io/zammad/zammad:7.3.1@sha256:e17bd047a54497f067b917eb32243b9a683fb4651ef2dd2fff194dcc9569035b
 
 ENV ELASTICSEARCH_ENABLED=false \
     POSTGRESQL_DB=zammad_production \
